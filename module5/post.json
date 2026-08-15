@@ -1,0 +1,32 @@
+{
+    "S001": {
+        "name": "Rahim Uddin",
+        "age": 18,
+        "student_class": 10,
+        "roll": 1,
+        "math_mark": 85,
+        "english_mark": 78,
+        "science_mark": 88,
+        "phone": "01710000001"
+    },
+    "S002": {
+        "name": "Mahamudul",
+        "age": 22,
+        "student_class": 12,
+        "roll": 1,
+        "math_mark": 91,
+        "english_mark": 51,
+        "science_mark": 91,
+        "phone": "01500000000"
+    },
+    "S003": {
+        "name": "karim",
+        "age": 1,
+        "student_class": 12,
+        "roll": 5,
+        "math_mark": 61,
+        "english_mark": 61,
+        "science_mark": 71,
+        "phone": "01500000000"
+    }
+}

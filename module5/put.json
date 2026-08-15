@@ -1,0 +1,92 @@
+{
+    "S003": {
+        "name": "Nusrat Jahan",
+        "age": 18,
+        "student_class": 10,
+        "roll": 3,
+        "math_mark": 92,
+        "english_mark": 89,
+        "science_mark": 94,
+        "phone": "01710000003"
+    },
+    "S004": {
+        "name": "Sabbir Ahmed",
+        "age": 17,
+        "student_class": 10,
+        "roll": 4,
+        "math_mark": 76,
+        "english_mark": 70,
+        "science_mark": 79,
+        "phone": "01710000004"
+    },
+    "S005": {
+        "name": "Fatema Akter",
+        "age": 18,
+        "student_class": 10,
+        "roll": 5,
+        "math_mark": 88,
+        "english_mark": 91,
+        "science_mark": 90,
+        "phone": "01710000005"
+    },
+    "S006": {
+        "name": "Arif Hossain",
+        "age": 17,
+        "student_class": 10,
+        "roll": 6,
+        "math_mark": 72,
+        "english_mark": 68,
+        "science_mark": 75,
+        "phone": "01710000006"
+    },
+    "S007": {
+        "name": "Tasnim Islam",
+        "age": 18,
+        "student_class": 10,
+        "roll": 7,
+        "math_mark": 95,
+        "english_mark": 93,
+        "science_mark": 96,
+        "phone": "01710000007"
+    },
+    "S008": {
+        "name": "Mehedi Hasan",
+        "age": 17,
+        "student_class": 10,
+        "roll": 8,
+        "math_mark": 81,
+        "english_mark": 77,
+        "science_mark": 84,
+        "phone": "01710000008"
+    },
+    "S009": {
+        "name": "Jannatul Ferdous",
+        "age": 18,
+        "student_class": 10,
+        "roll": 9,
+        "math_mark": 90,
+        "english_mark": 87,
+        "science_mark": 91,
+        "phone": "01710000009"
+    },
+    "S010": {
+        "name": "Rifat Hossain",
+        "age": 17,
+        "student_class": 10,
+        "roll": 10,
+        "math_mark": 79,
+        "english_mark": 74,
+        "science_mark": 81,
+        "phone": "01710000010"
+    },
+    "S012": {
+        "name": "Mahamudul karim",
+        "age": 12,
+        "student_class": 2,
+        "roll": 1,
+        "math_mark": 1,
+        "english_mark": 1,
+        "science_mark": 1,
+        "phone": 1500000000
+    }
+}

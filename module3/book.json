@@ -1,0 +1,90 @@
+[
+    {
+        "book_id": 1,
+        "title": "Sapiens",
+        "author": "Yuval Noah Harari",
+        "genre": "history",
+        "pages": 443,
+        "rating": 4.8
+    },
+    {
+        "book_id": 2,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "genre": "self-help",
+        "pages": 320,
+        "rating": 4.7
+    },
+    {
+        "book_id": 3,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "genre": "fiction",
+        "pages": 208,
+        "rating": 4.6
+    },
+    {
+        "book_id": 4,
+        "title": "Rich Dad Poor Dad",
+        "author": "Robert Kiyosaki",
+        "genre": "finance",
+        "pages": 336,
+        "rating": 4.5
+    },
+    {
+        "book_id": 5,
+        "title": "Think and Grow Rich",
+        "author": "Napoleon Hill",
+        "genre": "self-help",
+        "pages": 238,
+        "rating": 4.4
+    },
+    {
+        "book_id": 6,
+        "title": "1984",
+        "author": "George Orwell",
+        "genre": "dystopian",
+        "pages": 328,
+        "rating": 4.7
+    },
+    {
+        "book_id": 7,
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "genre": "classic",
+        "pages": 281,
+        "rating": 4.8
+    },
+    {
+        "book_id": 8,
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "genre": "fantasy",
+        "pages": 310,
+        "rating": 4.7
+    },
+    {
+        "book_id": 9,
+        "title": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "genre": "finance",
+        "pages": 256,
+        "rating": 4.6
+    },
+    {
+        "book_id": 10,
+        "title": "Deep Work",
+        "author": "Cal Newport",
+        "genre": "productivity",
+        "pages": 296,
+        "rating": 4.5
+    },
+    {
+        "book_id": 11,
+        "title": "Deep ",
+        "author": "Cal Newport",
+        "genre": "productivity",
+        "pages": 356,
+        "rating": 4.5
+    }
+]

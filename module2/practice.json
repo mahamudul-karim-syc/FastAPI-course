@@ -1,0 +1,42 @@
+{
+  "001": {
+    "name": "Rahim Uddin",
+    "roll": 101,
+    "age": 18,
+    "class": "10",
+    "phone": "01711111111",
+    "subjects": ["Math", "English", "ICT"]
+  },
+  "002": {
+    "name": "Karim Hasan",
+    "roll": 102,
+    "age": 17,
+    "class": "10",
+    "phone": "01822222222",
+    "subjects": ["Physics", "Chemistry", "Biology"]
+  },
+  "003": {
+    "name": "Sakib Ahmed",
+    "roll": 103,
+    "age": 18,
+    "class": "10",
+    "phone": "01933333333",
+    "subjects": ["Math", "ICT", "English"]
+  },
+  "004": {
+    "name": "Nusrat Jahan",
+    "roll": 104,
+    "age": 17,
+    "class": "10",
+    "phone": "01644444444",
+    "subjects": ["Biology", "Chemistry", "English"]
+  },
+  "005": {
+    "name": "Tanvir Islam",
+    "roll": 105,
+    "age": 18,
+    "class": "10",
+    "phone": "01555555555",
+    "subjects": ["Math", "Physics", "ICT"]
+  }
+}

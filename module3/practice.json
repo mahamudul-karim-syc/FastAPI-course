@@ -1,0 +1,72 @@
+{
+  "1": {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "history",
+    "pages": 443,
+    "rating": 4.8
+  },
+  "2": {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "self-help",
+    "pages": 320,
+    "rating": 4.7
+  },
+  "3": {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "fiction",
+    "pages": 208,
+    "rating": 4.6
+  },
+  "4": {
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "genre": "finance",
+    "pages": 336,
+    "rating": 4.5
+  },
+  "5": {
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "genre": "self-help",
+    "pages": 238,
+    "rating": 4.4
+  },
+  "6": {
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "dystopian",
+    "pages": 328,
+    "rating": 4.7
+  },
+  "7": {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "classic",
+    "pages": 281,
+    "rating": 4.8
+  },
+  "8": {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "fantasy",
+    "pages": 310,
+    "rating": 4.7
+  },
+  "9": {
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "genre": "finance",
+    "pages": 256,
+    "rating": 4.6
+  },
+  "10": {
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "genre": "productivity",
+    "pages": 296,
+    "rating": 4.5
+  }
+}
